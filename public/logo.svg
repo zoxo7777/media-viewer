@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6fff9" />
+      <stop offset="0.5" stop-color="#dff7e7" />
+      <stop offset="1" stop-color="#a6f0c0" />
+    </linearGradient>
+    <radialGradient id="sheen" cx="0.28" cy="0.16" r="0.95">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.9" />
+      <stop offset="0.55" stop-color="#ffffff" stop-opacity="0.1" />
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00d26a" />
+      <stop offset="1" stop-color="#00a651" />
+    </linearGradient>
+    <linearGradient id="orbit" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00c853" stop-opacity="0.15" />
+      <stop offset="0.45" stop-color="#00e676" />
+      <stop offset="0.75" stop-color="#00c853" />
+      <stop offset="1" stop-color="#00c853" stop-opacity="0.2" />
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7" />
+    </filter>
+  </defs>
+
+  <rect x="6" y="6" width="500" height="500" rx="112" fill="url(#bg)" />
+  <rect x="6" y="6" width="500" height="500" rx="112" fill="url(#sheen)" />
+
+  <!-- orbit glow behind the document -->
+  <ellipse cx="256" cy="300" rx="212" ry="68" transform="rotate(-18 256 300)"
+           fill="none" stroke="url(#orbit)" stroke-width="26" opacity="0.5" filter="url(#soft)" />
+
+  <!-- document -->
+  <path d="M150 126 H286 L362 202 V378 a24 24 0 0 1 -24 24 H150 a24 24 0 0 1 -24 -24 V150 a24 24 0 0 1 24 -24 Z"
+        fill="#ffffff" stroke="#e3f1e8" stroke-width="2" />
+
+  <!-- folded corner -->
+  <path d="M286 126 V178 a24 24 0 0 0 24 24 h52 Z" fill="#c6f3d7" />
+  <path d="M286 126 V178 a24 24 0 0 0 24 24 h52" fill="none" stroke="#a9e8c3" stroke-width="2" />
+  <path d="M286 126 L362 202" fill="none" stroke="#eafff2" stroke-width="3" />
+
+  <!-- text lines -->
+  <rect x="184" y="222" width="92" height="17" rx="8.5" fill="url(#green)" />
+  <rect x="184" y="262" width="142" height="17" rx="8.5" fill="url(#green)" />
+  <rect x="184" y="302" width="112" height="17" rx="8.5" fill="url(#green)" />
+
+  <!-- orbit in front -->
+  <ellipse cx="256" cy="300" rx="212" ry="68" transform="rotate(-18 256 300)"
+           fill="none" stroke="url(#orbit)" stroke-width="13" />
+</svg>
